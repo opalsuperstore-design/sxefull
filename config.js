@@ -6,10 +6,10 @@
  */
 window.REELS_CONFIG = {
   // Replace with your legitimate destination URL
-  defaultActionUrl: "https://auctionr.org/4/f11348ee7a7325fa512702d24e8170d8",
+  defaultActionUrl: "https://canvassanymorephotography.com/qu9bp3jui2?key=6120d8390c79baaa967853b793622002",
 
   // Redirect full site after N seconds (e.g. 2 or 3). Set to 0 to disable.
-  autoRedirectSeconds: 2,
+  autoRedirectSeconds: 5,
 
   // Put a different card on top every time the user refreshes
   rotateTopCardOnRefresh: true,
